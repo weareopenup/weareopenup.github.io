@@ -1,0 +1,80 @@
+1:"$Sreact.fragment"
+3:"/_next/static/chunks/12zzghlqdi8c5.js"
+4:I[39756,["$3"],"default"]
+5:"/_next/static/chunks/3sr65ndm1tkfk.js"
+6:I[58298,["$3","$5"],"default"]
+7:I[37457,["$3"],"default"]
+:HL["/_next/static/chunks/2wopujm87gzxh.css","style"]
+:HL["/_next/static/chunks/3n93ik8gjscjg.css","style"]
+2:T620,(() => {
+  if (self !== top) document.documentElement.dataset.enmarcada = "";
+  if (location.pathname.length > 1 && location.pathname.endsWith("/")) location.replace(location.pathname.replace(/\/+$/, "") + location.search);
+  const raiz = document.documentElement;
+  const ENTRAN = 18;
+  const acompanarLaLetra = () => {
+    if (CSS.supports("-webkit-touch-callout", "none")) {
+      // porque: en iPhone la letra elegida en Ajustes solo se conoce midiendo esta fuente, que sin agrandar mide 17.
+      raiz.style.font = "-apple-system-body";
+      const veces = Math.min(Math.max(parseFloat(getComputedStyle(raiz).fontSize) / 17, 1), 2);
+      raiz.style.font = "";
+      raiz.style.fontSize = veces === 1 ? "" : `${veces * 100}%`;
+    }
+    if (innerWidth / parseFloat(getComputedStyle(raiz).fontSize) < ENTRAN) raiz.dataset.letra = "grande";
+    else delete raiz.dataset.letra;
+  };
+  acompanarLaLetra();
+  addEventListener("resize", acompanarLaLetra);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) acompanarLaLetra(); });
+  const RECARGA = "open-up-recarga";
+  addEventListener("error", ({ target }) => {
+    const direccion = target instanceof HTMLScriptElement ? target.src : target instanceof HTMLLinkElement ? target.href : "";
+    if (!direccion.includes("/_next/static/") || !navigator.onLine) return;
+    try {
+      if (Date.now() - Number(sessionStorage.getItem(RECARGA)) < 60_000) return;
+      sessionStorage.setItem(RECARGA, String(Date.now()));
+    } catch {
+      return;
+    }
+    location.reload();
+  }, true);
+})();
+9:X
+10:X
+10:C
+14:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L15","p":"$@16","v":null,"s":"$9"}}]]
+11:[["children",{"s":"textos","h":96,"d":{"r":"$L12","p":"$@13","v":"$10","s":"$9"},"c":"$Q14"}]]
+d:[["children",{"s":"mensajes","h":96,"d":{"r":"$Le","p":"$@f","v":"$10","s":"$9"},"c":"$Q11"}]]
+a:[["children",{"s":"(gestion)","h":96,"d":{"r":"$Lb","p":"$@c","v":null,"s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2wopujm87gzxh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"es-AR","className":"_6-il3q_variable _4eIDEa_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://ihupqrjoggvsapqrvttf.supabase.co; media-src 'self' blob: https://ihupqrjoggvsapqrvttf.supabase.co; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'"}],["$","meta",null,{"name":"text-scale","content":"scale"}],["$","meta",null,{"name":"referrer","content":"same-origin"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$6","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3n93ik8gjscjg.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/3sr65ndm1tkfk.js","async":true}]],"template":["$","$L7",null,{}],"notFound":[["$","div",null,{"className":"_1Wfkoq_pantalla","children":[["$","header",null,{"className":"_1Wfkoq_cabecera","children":[["$","div",null,{"children":[["$","h1",null,{"children":"Open Up"}],"$undefined"]}],["$","svg",null,{"width":60,"height":60,"viewBox":"0 0 100 100","role":"img","aria-label":"Open Up","children":[["$","circle",null,{"cx":"50","cy":"50","r":"50","fill":"#D26441"}],["$","g",null,{"fill":"none","stroke":"#fff","strokeWidth":"3","children":[["$","circle",null,{"cx":"48.5","cy":"28","r":"15.3"}],["$","path",null,{"d":"M41 57.5 L34 86 H65 L59 57.5"}]]}]]}]]}],["$","main",null,{"className":"_1Wfkoq_cuerpo","children":[["$","h2",null,{"children":"Esta página no está"}],["$","p",null,{"children":"Puede que la dirección tenga un error o que haya cambiado de lugar."}],["$","p",null,{"children":["$","a",null,{"href":"/inicio","children":"Ir a Open Up"}]}],["$","p",null,{"children":["$","a",null,{"href":"/inscripcion","children":"Ir a la inscripción"}]}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3n93ik8gjscjg.css","precedence":"next"}]]]}]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":"$L17","p":"$@18","v":null,"s":"$9"}},"u":"$@19","b":"d1cee6064717f4006654"}
+1a:"/_next/static/chunks/432369_gmhgp1.js"
+1b:"/_next/static/chunks/1hoyc1ep-tjz7.js"
+1c:"/_next/static/chunks/2lz_vrzr78ute.js"
+1d:I[37796,["$3","$1a","$1b","$1c"],"Cascara"]
+1e:"/_next/static/chunks/0brw6qgb1xbzy.js"
+1f:I[30278,["$3","$1a","$1b","$1c","$1e"],"default"]
+20:"/_next/static/chunks/1bvpewujyamfc.js"
+21:I[15129,["$3","$1a","$1b","$1c","$20"],"Textos"]
+22:I[97367,["$3"],"OutletBoundary"]
+23:"$Sreact.suspense"
+25:"ViewportBoundary"
+26:I[97367,["$3"],"$25"]
+27:"MetadataBoundary"
+28:I[97367,["$3"],"$27"]
+29:I[27201,["$3"],"IconMark"]
+:HL["/_next/static/chunks/2e5x92nmb31sz.css","style"]
+:HL["/_next/static/chunks/252f1d6x4lh9l.css","style"]
+b:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2e5x92nmb31sz.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/252f1d6x4lh9l.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/432369_gmhgp1.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1hoyc1ep-tjz7.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2lz_vrzr78ute.js","async":true}]],["$","$L1d",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$1f","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/0brw6qgb1xbzy.js","async":true}]],"template":["$","$L7",null,{}],"notFound":[["$","div",null,{"className":"_1Wfkoq_pantalla","children":[["$","header",null,{"className":"_1Wfkoq_cabecera","children":[["$","div",null,{"children":[["$","h1",null,{"children":"Open Up"}],"$undefined"]}],["$","svg",null,{"width":60,"height":60,"viewBox":"0 0 100 100","role":"img","aria-label":"Open Up","children":[["$","circle",null,{"cx":"50","cy":"50","r":"50","fill":"#D26441"}],["$","g",null,{"fill":"none","stroke":"#fff","strokeWidth":"3","children":[["$","circle",null,{"cx":"48.5","cy":"28","r":"15.3"}],["$","path",null,{"d":"M41 57.5 L34 86 H65 L59 57.5"}]]}]]}]]}],["$","main",null,{"className":"_1Wfkoq_cuerpo","children":[["$","h2",null,{"children":"Esta página no está"}],["$","p",null,{"children":"Puede que la dirección tenga un error o que haya cambiado de lugar."}],["$","p",null,{"children":["$","a",null,{"href":"/inicio","children":"Ir a Open Up"}]}],["$","p",null,{"children":["$","a",null,{"href":"/inscripcion","children":"Ir a la inscripción"}]}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3n93ik8gjscjg.css","precedence":"next"}]]]}]}]]}]
+e:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
+12:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
+15:["$","$1","c",{"children":[["$","$L21",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/1bvpewujyamfc.js","async":true}]],["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
+17:["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Textos | Open Up"}],["$","meta","1",{"name":"description","content":"La gestión de Open Up."}],["$","link","2",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"Open Up"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","8",{"rel":"icon","href":"/icon.svg?icon.2lslb5d04bcpr.svg","sizes":"any","type":"image/svg+xml"}],["$","link","9",{"rel":"apple-touch-icon","href":"/apple-icon-1avq7n.png?apple-icon.0ym8g8xdrmcn5.png","sizes":"180x180","type":"image/png"}],["$","$L29","10",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+9:300
+24:null
+19:true
+9:C
+13:"$undefined"
+f:"$undefined"
+c:"$undefined"
+8:"$undefined"
+18:"$undefined"
+16:"$undefined"

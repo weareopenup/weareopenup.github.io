@@ -1,0 +1,11 @@
+:HL["/_next/static/chunks/2wopujm87gzxh.css","style"]
+:HL["/_next/static/chunks/2e5x92nmb31sz.css","style"]
+:HL["/_next/static/chunks/252f1d6x4lh9l.css","style"]
+:HL["/_next/static/media/4686f7842ee651e2-s.p.2zp15__9k16__.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/3n93ik8gjscjg.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":"cuentas","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"configuracion","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(gestion)","h":96,"c":"$Q2"}]]
+0:{"b":"d1cee6064717f4006654","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,1 @@
+@media print{@page{margin:14mm}body:has([data-hoja]) :is(nav,aside,dialog,header,a[href=\#contenido]):not([data-hoja] *){display:none}body:has([data-hoja]) :is(div,main):has([data-hoja]){background:0 0;min-height:0;margin:0;padding:0;display:block}body:has([data-hoja]) [data-hoja]{max-width:none;box-shadow:none;border:0}body:has([data-hoja]) [data-no-se-imprime]{display:none}}
